@@ -20,5 +20,9 @@
       "news": "67\n67 aura",
       "server": "no hay server"
     }
-  ]
-}
+      "id": "keowars",
+  "name": "keo wars",
+  "mrpack_url": "https://raw.githubusercontent.com/Pinguinoby02/launcher-ng/main/packs/keowars.mrpack",
+  "news": "gracias a gokukeo por el modpack",
+  "server": "no hay ip jeje"
+
