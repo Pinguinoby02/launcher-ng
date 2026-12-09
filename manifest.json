@@ -1,7 +1,7 @@
 {
   "title": "Negritos Launcher",
   "accent": "#ffa41b",
-  "launcher": {"version": "1.0.5",
+  "launcher": {"version": "1.0.6",
     "url": "https://github.com/Pinguinoby02/launcher-ng/releases/latest/download/launcher.exe"
   },
   "hero": "https://raw.githubusercontent.com/Pinguinoby02/launcher-ng/main/hero.png",
